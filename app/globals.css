@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{--lime:#d0f66a;--ink:#121b15}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f5ef;color:var(--ink);font-family:Arial,sans-serif}.wrap{width:min(1180px,90%);margin:auto}header,.hero{background:#101b15;color:#f4f5ee}header{padding:23px 0;border-bottom:1px solid #344039}nav,header a,.primary,footer a{font-size:14px}.logo{display:inline-flex;align-items:center;font-size:29px;font-weight:900;letter-spacing:-2px}.logo>span:last-child{color:#a0ba52}.mark{display:inline-grid;place-items:center;background:var(--lime);color:var(--ink);width:33px;height:33px;margin-right:9px;border-radius:6px;transform:skew(-8deg);line-height:1}.outlineBtn{border:1px solid #7c8979;padding:9px 17px;border-radius:5px}.hero{background-image:radial-gradient(ellipse at 84% 52%,#354832 0,transparent 53%)}.heroGrid{padding:85px 0 92px;display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:center}.kicker,.topline,.caption,.duration,.price small{font:600 11px/1.6 monospace;letter-spacing:.12em}.kicker{display:flex;align-items:center;gap:10px}.kicker i{width:20px;height:3px;background:#8aa74c}.hero .kicker{color:var(--lime)}h1{font-size:clamp(54px,6.1vw,92px);line-height:.98;font-weight:800;letter-spacing:-.067em;margin:23px 0}em{color:var(--lime);font-style:normal}.lead{color:#ccd3ca;max-width:460px;line-height:1.65}.primary{display:inline-flex;align-items:center;gap:25px;background:var(--lime);color:var(--ink);border-radius:5px;font-weight:700;margin-top:28px;padding:15px 21px}.preview{border:1px solid #6a795e;border-radius:13px;overflow:hidden;background:#19251e;box-shadow:12px 15px 0 #111c1577}.topline,.caption{padding:13px 22px;background:#253329;color:#c3d1b8}.topline{display:flex;justify-content:space-between}.screen{padding:26px}.screen button{border:1px solid #51624e;color:#c9d2c6;border-radius:20px;padding:5px 13px;font-size:13px}.screen button[aria-pressed=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}.screen h2{font-size:28px;letter-spacing:-1px;font-weight:700;margin:27px 0 17px}.row{display:flex;align-items:center;gap:11px;background:#26352b;padding:14px;border-radius:6px}.subject,.symbol{color:var(--lime);font:600 20px monospace}.subject{min-width:28px}.row strong,.row small,.price strong{display:block}.row small{color:#bdc8bd;font-size:12px}.duration{margin-left:auto;letter-spacing:0;color:#c9d9bb}.caption{letter-spacing:0;font-weight:400}.blockSection{padding:72px 0}.blockSection h2,.offer h2{font-size:clamp(30px,4vw,50px);font-weight:750;line-height:1.1;letter-spacing:-.055em;margin:14px 0}.muted,article p{color:#505c52}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:32px}.cards article{border-top:1px solid #afbaa7;padding:20px 0}.symbol{color:#52713a;font-size:29px}h3{font-size:21px;font-weight:700;margin:12px 0 6px}.offer{display:flex;align-items:center;justify-content:space-between;gap:35px;background:#deebc5;border-radius:10px;padding:40px}.offer p{max-width:480px}.price{flex-shrink:0}.price strong{font-size:48px;letter-spacing:-3px}footer{padding:35px 0}a:hover,button:hover{opacity:.8}:focus-visible{outline:3px solid #719427;outline-offset:4px}@media(max-width:760px){.heroGrid,.cards{grid-template-columns:1fr}.heroGrid{gap:38px;padding:48px 0}.screen{padding:17px}.cards{gap:5px}.offer{align-items:flex-start;flex-direction:column;padding:25px}.blockSection{padding:48px 0}.duration{font-size:10px}.row{padding:10px}.heroGrid h1{font-size:clamp(52px,11vw,78px)}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Tipografia da referência, com as alternativas abertas incluídas no projeto. */
+:root {
+  --display: Gotham, "Gotham HTF", "Space Grotesk Variable", sans-serif;
+  --body: Gotham, "Gotham HTF", "Inter Variable", sans-serif;
+}
+body {font-family:var(--body)}
+h1,h2,h3,.logo,.primary,.outlineBtn,.price strong,summary,.screen button {font-family:var(--display)}
+h1 {font-weight:700;line-height:1.04;letter-spacing:-.055em}
+.hero {position:relative;isolation:isolate;overflow:hidden;background:#0b211b}
+.hero::before {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse at 83% 57%,#32744788,transparent 48%),
+    repeating-radial-gradient(ellipse at 82% 90%,transparent 0 26px,#9cd7a714 27px 28px,transparent 29px 46px);
+  mask-image:linear-gradient(95deg,transparent,#000 70%);
+}
+.heroGrid {padding-block:clamp(56px,8vw,115px)}
+.hero h1 em {background:linear-gradient(110deg,#c6f45e,#83e8af);background-clip:text;color:transparent}
+.lead {line-height:1.75}
+.primary,.outlineBtn,.screen button {transition:transform .2s,box-shadow .2s,background .2s}
+.primary:hover,.primary:focus-visible {opacity:1;transform:translateY(-2px);box-shadow:0 6px 20px #87aa4138}
+.preview {background:linear-gradient(150deg,#263e30,#11251c);box-shadow:0 35px 65px #03110b77;border-color:#71856d;border-radius:18px}
+.topline {background:#ffffff08;border-bottom:1px solid #ffffff16}
+.topline span:last-child {color:#bbec70}
+.row {background:#ffffff09;border:1px solid #ffffff12}
+.subject,.symbol {display:inline-grid;place-items:center;border-radius:10px}
+.subject {width:36px;height:36px;background:#abc78120;color:#d5f4a7}
+.caption {display:flex;align-items:center;gap:9px;background:#0b1d16}
+.statusDot {width:7px;height:7px;border-radius:50%;background:#b8ec74;box-shadow:0 0 0 4px #b8ec7419}
+.cards article {background:#fbfcf7;border:1px solid #d7decf;border-radius:16px;padding:25px}
+.symbol {width:46px;height:46px;background:#e5efd6}
+.offer {background:linear-gradient(115deg,#1a3729,#274c35);color:#f5f9ee}
+.offer .price {border-left:1px solid #ffffff36;padding-left:32px}
+.offer .price .primary {background:#d0f66a!important;color:#15221b!important}
+footer a:hover,nav a:hover {color:#d0f66a}
+@keyframes arrive {from {opacity:0;transform:translateY(10px)} to {opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference) {
+  .heroGrid>div,.previewRows .row,details[open]>p,section[role=status] {animation:arrive .4s ease-out both}
+  .heroGrid>.preview,.previewRows .row:nth-child(2) {animation-delay:.06s}
+  .previewRows .row:nth-child(3) {animation-delay:.12s}
+}
+@media(max-width:760px) {.offer .price {padding:16px 0 0;border-left:0;border-top:1px solid #ffffff36;width:100%}}
